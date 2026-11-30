@@ -1,15 +1,15 @@
 {
   "authority_commit": "eb634e5b19725ecc87902543058a4dd2a2e089c7",
-  "bundle_digest": "sha256:254b655ea4a77f113afa8766e3f5976afb110704e46ae64ae439ec21f666cead",
-  "expires_at": "2026-11-25T08:30:53Z",
+  "bundle_digest": "sha256:0c49e295f980e34a8bc27ca295714473bf0b5c43f3876968610bba63736a883c",
+  "expires_at": "2026-12-02T09:39:44Z",
   "findings": [
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "8 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -24,7 +24,7 @@
               "dependency": "wrangler",
               "section": "devDependencies",
               "target_spec": "^4.149.0",
-              "target_version": "4.167.0",
+              "target_version": "4.169.1",
               "vulnerability_ids": [
                 "GHSA-2m5v-pch6-74hx",
                 "GHSA-4qv8-2p9j-2685",
@@ -41,7 +41,7 @@
           "lockfile_file": "package-lock.json",
           "manifest_file": "package.json",
           "npm_version": "10.9.3",
-          "target_lockfile_sha256": "sha256:a30b640a3f856e341a1f0cb30f507dc354b6ab21254dd55e362fa899a4a1cbed",
+          "target_lockfile_sha256": "sha256:9812f8bd71b51f389d29b46d22b0fc5ea4c27b74b5a5877f05aeecc30294811f",
           "target_manifest_sha256": "sha256:df63eba9f9f09ead6bf86e10a095746fc609f42ae7c75cf9efc2eefa638b8916",
           "transitive_updates": [],
           "vulnerability_ids": [
@@ -73,11 +73,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -102,11 +102,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -131,11 +131,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "1 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -160,11 +160,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -189,11 +189,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -218,11 +218,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -247,11 +247,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -276,11 +276,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -305,11 +305,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in worker/package-lock.json."
       },
@@ -334,11 +334,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in worker/package-lock.json."
       },
@@ -363,11 +363,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "10 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -392,11 +392,11 @@
     },
     {
       "category": "security",
-      "detected_at": "2026-11-23T20:30:53Z",
+      "detected_at": "2026-11-30T21:39:44Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/45259950548"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/46518895652"
         ],
         "summary": "9 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
       },
@@ -420,7 +420,7 @@
       }
     }
   ],
-  "generated_at": "2026-11-23T20:30:53Z",
+  "generated_at": "2026-11-30T21:39:44Z",
   "policy_digest": "sha256:484b33e502a63c1a94689f682e5a46d9f2b73432edc0b8dc5cce26b45d084fe6",
   "producer": "AtlasReaper311/atlas-dep-audit",
   "public_only": true,
@@ -472,7 +472,7 @@
     },
     {
       "base_branch": "main",
-      "base_sha": "3cf2983addf91d180781fb653ffab1e5a501e0f5",
+      "base_sha": "cd62a1f7b61301409eabf744007706927597674d",
       "repository": "AtlasReaper311/atlas-systems"
     },
     {
@@ -528,8 +528,8 @@
   ],
   "schema_version": "atlas-control-plane/gardener-finding-bundle/v1",
   "source_commit": "d8b99b729862bf070cec545f225d84ea649399e5",
-  "source_report_digest": "sha256:0cff8e29dfdf50011a7358007a79c06c1202f47ed504e3efb4004e92b7f52809",
+  "source_report_digest": "sha256:4d16425f076854852cf69c5bf688681d040f255bda6f91b0eca4bd6d5fec800a",
   "source_run_attempt": 1,
-  "source_run_id": "45259950548",
+  "source_run_id": "46518895652",
   "source_workflow": ".github/workflows/audit.yml"
 }
