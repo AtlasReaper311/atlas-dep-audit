@@ -1,177 +1,427 @@
 {
   "authority_commit": "eb634e5b19725ecc87902543058a4dd2a2e089c7",
-  "bundle_digest": "sha256:605ee985e5eb111dfad0f8c1db9ea7b283c055e1a40c8ab7f72d57807291c422",
-  "expires_at": "2026-12-23T06:10:23Z",
+  "bundle_digest": "sha256:e83aefdb551aebbec24a22df6050761235b6a3cee040ca9c4c4fd28591ce8fd9",
+  "expires_at": "2026-12-30T07:24:05Z",
   "findings": [
     {
-      "category": "security",
-      "detected_at": "2026-12-21T18:10:23Z",
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
       "evidence": {
         "redacted": true,
         "references": [
-          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/50865917546"
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
         ],
-        "summary": "1 known vulnerability identifier(s) affect dependencies recorded in package-lock.json."
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
       },
-      "fingerprint": "sha256:ef4c5837d4d5465e7ccef47c4e3d4632e3af0dc6182e6982ae232919e5466f2a",
-      "location": "package-lock.json",
+      "fingerprint": "sha256:05baf6b140ff6c5e203c93df8674f94026d22cf566aefb329cc3c87fae21da7f",
+      "location": ".gitignore",
       "remediation": {
-        "candidate": {
-          "direct_updates": [],
-          "kind": "npm-lock-security-remediation",
-          "lockfile_file": "package-lock.json",
-          "manifest_file": "package.json",
-          "npm_version": "10.9.3",
-          "target_lockfile_sha256": "sha256:7475f3b6149d4fd2b44d717044a1d2ec70471a5564016496ec857aa40b0547f2",
-          "target_manifest_sha256": "sha256:3098925c1029e023f5f42aa69b95b803dee01724b899ac5950e64f4d78538ca9",
-          "transitive_updates": [
-            {
-              "current_version": "7.8.5",
-              "dependency": "semver",
-              "package_path": "node_modules/semver",
-              "parents": [
-                {
-                  "package_path": "node_modules/sharp",
-                  "specifier": "^7.8.5"
-                }
-              ],
-              "target_version": "7.8.6",
-              "vulnerability_ids": [
-                "GHSA-rfgr-cjwv-66j6"
-              ]
-            }
-          ],
-          "vulnerability_ids": [
-            "GHSA-rfgr-cjwv-66j6"
-          ]
-        },
-        "disposition": "remediation-available",
         "eligible": true,
-        "reason": "Deterministic ADR-0016 npm graph remediation is available."
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
       },
-      "rule_id": "dependency-vulnerability",
+      "rule_id": "python-cache-ignore",
       "schema_version": "atlas-control-plane/finding/v1",
       "severity": "warning",
       "source": {
-        "check_id": "dependency-vulnerability",
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/atlas-api-public"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:205e7b60004215e17193aabaef0167c5129a867f4e753dcdbdb9f47e3cb2f508",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/github-pulse"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:251773d9ff21ea897853324577afe172ffdb2906b6601c41184044e8bd6ce057",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
         "producer": "atlas-dep-audit",
         "producer_version": "1.1.0"
       },
       "subject": {
         "repository": "AtlasReaper311/atlas-notify"
       }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:26b5346e24e42cac757baca415201f9f0077756b34974753136db657a0a9c9b4",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/site-pulse"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:4183613f9973c2086e3fb12653a6c4e4027cd2025ef0c2b302296b8e9fd09309",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/ramone-edge"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:42592c851097b2dda24cf9334d7b9b57696b415d8ceb62f23c09d6ef60657976",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/atlas-blackbox"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:7a1f0a8c99273b1ffe52a9bb53f7a5b5a54613d7cd8c4321f8d110c1603a6927",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/deploy-watch"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:7c51c07a4e0de9726ebc0524b3186e1298f97f6917fcbe54508d707f23d2edd7",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/atlas-api-index"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:9d35b7810ef0ba542af69196fa48645d08f8147ada824e5c70721daf34a79d49",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/atlas-daily-digest"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:a8e5b70e65e8149f24e14a75de3fcf06fea955d417e7a6ba4b114f9cde8ba9df",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/specular-sonify"
+      }
+    },
+    {
+      "category": "policy",
+      "detected_at": "2026-12-28T19:24:05Z",
+      "evidence": {
+        "redacted": true,
+        "references": [
+          "https://github.com/AtlasReaper311/atlas-dep-audit/actions/runs/52367906804"
+        ],
+        "summary": "Missing Python cache ignore rule(s): *.py[cod], __pycache__/"
+      },
+      "fingerprint": "sha256:ebac3c5251f13d4415f44131ee370f7c70fc9c2abb07acd0f18a4732a5fee2ca",
+      "location": ".gitignore",
+      "remediation": {
+        "eligible": true,
+        "reason": "Deterministic housekeeping fixer is allowlisted; tracked binary deletion remains review-only."
+      },
+      "rule_id": "python-cache-ignore",
+      "schema_version": "atlas-control-plane/finding/v1",
+      "severity": "warning",
+      "source": {
+        "check_id": "python-cache-ignore",
+        "producer": "atlas-dep-audit",
+        "producer_version": "1.1.0"
+      },
+      "subject": {
+        "repository": "AtlasReaper311/ramone-voice-trigger"
+      }
     }
   ],
-  "generated_at": "2026-12-21T18:10:23Z",
+  "generated_at": "2026-12-28T19:24:05Z",
   "policy_digest": "sha256:484b33e502a63c1a94689f682e5a46d9f2b73432edc0b8dc5cce26b45d084fe6",
   "producer": "AtlasReaper311/atlas-dep-audit",
   "public_only": true,
   "repository_snapshots": [
     {
       "base_branch": "main",
-      "base_sha": "bcfdfb2c843d2d1d1d53429765c25aa310b1bf51",
+      "base_sha": "d7b4869f2525e850e4b219eb41b738e60bd556a7",
       "repository": "AtlasReaper311/atlas-api-index"
     },
     {
       "base_branch": "main",
-      "base_sha": "9aa79e7ab4c45d8b6f7c50c4cb06a10b99cf716c",
+      "base_sha": "ca1df545fcc655abb7268bae8b044192bd2983ea",
       "repository": "AtlasReaper311/atlas-api-public"
     },
     {
       "base_branch": "main",
-      "base_sha": "4210dc88da56f51021615e25eabf76ff47e4b18c",
+      "base_sha": "cf8bed973f77541edbe0d8ec86487bec4cffe928",
       "repository": "AtlasReaper311/atlas-blackbox"
     },
     {
       "base_branch": "main",
-      "base_sha": "666a228b5f141978ce87b6a9886cb86b861785f4",
+      "base_sha": "d5d8cf6e7aeaff08911ee75a56288cdcec801b5b",
       "repository": "AtlasReaper311/atlas-corpus"
     },
     {
       "base_branch": "main",
-      "base_sha": "b91d48f754ebb4042599445e7a5369566a26b886",
+      "base_sha": "700b822403e555e39bf6efd5b5975b351ff782f6",
       "repository": "AtlasReaper311/atlas-daily-digest"
     },
     {
       "base_branch": "main",
-      "base_sha": "d14ec34931d03bf740676cdb7de023bb812bafc1",
+      "base_sha": "754b7cb5cdcfceebc21325a9ff56bb12efffa148",
       "repository": "AtlasReaper311/atlas-doc-viewer"
     },
     {
       "base_branch": "main",
-      "base_sha": "837fff857335b102a0a172340c42047adda453e9",
+      "base_sha": "4dec7ca240624bd5aabacda5f0c20dd0a1773db9",
       "repository": "AtlasReaper311/atlas-dora"
     },
     {
       "base_branch": "main",
-      "base_sha": "df65c8a37e6ecbfacbd205463e89d202daee32c1",
+      "base_sha": "0d2e2d53c2d76848ccbf7a3c810707ad754490f2",
       "repository": "AtlasReaper311/atlas-notify"
     },
     {
       "base_branch": "main",
-      "base_sha": "1f7c23a74c97bc775e23a437ba6017056c7d6260",
+      "base_sha": "e8501995b64120c2a7eb7ec2b3edaf6bfd26d516",
       "repository": "AtlasReaper311/atlas-quota-watch"
     },
     {
       "base_branch": "main",
-      "base_sha": "28262fdf6ea6693806e30a07a39cc06c016a8223",
+      "base_sha": "3d483659281b5da37e7e445f0f072c6fd9724e48",
       "repository": "AtlasReaper311/atlas-systems"
     },
     {
       "base_branch": "main",
-      "base_sha": "da4a5182d36fbd5e16cf304301eee977556cf56a",
+      "base_sha": "b1ab28b9addf0b2281d9bd8e7829cef41ff410ef",
       "repository": "AtlasReaper311/deploy-watch"
     },
     {
       "base_branch": "main",
-      "base_sha": "34ac92ba83798517706153ed85ffbbb1df63d4f0",
+      "base_sha": "024c12c1c9dfe88f9a13065f9d83a2aaed6c2143",
       "repository": "AtlasReaper311/github-pulse"
     },
     {
       "base_branch": "main",
-      "base_sha": "1f790da2e053817cd2d50c5564e969457266284c",
+      "base_sha": "237e01bc340997342d00e48ba4501aa69a74124d",
       "repository": "AtlasReaper311/ramone-edge"
     },
     {
       "base_branch": "main",
-      "base_sha": "1b0fed37b8b663fb173a1f977f1c3ad284bccb07",
+      "base_sha": "e6758a4dcf9b1781d2dfaa351a2b8cde659b6c5a",
       "repository": "AtlasReaper311/ramone-memory"
     },
     {
       "base_branch": "main",
-      "base_sha": "8457173063fe19cdd9f2f989388ef2e6881e5cf6",
+      "base_sha": "7a32f6c1fd7b7e9d4ae06ecceb33543ccc63987c",
       "repository": "AtlasReaper311/ramone-voice-trigger"
     },
     {
       "base_branch": "main",
-      "base_sha": "20f13d80ac7846641b08e8b3d73f74cc9e89c4e0",
+      "base_sha": "2855db16841198e61eedeab0458441113fc3105c",
       "repository": "AtlasReaper311/site-pulse"
     },
     {
       "base_branch": "main",
-      "base_sha": "edbe4d548f275b7f4d902cc22f1021521661b831",
+      "base_sha": "3352c362ae591d077c4c74aede92cc8e39ccaf29",
       "repository": "AtlasReaper311/specular-sentinel"
     },
     {
       "base_branch": "main",
-      "base_sha": "10d8db66f9a8f3bd8ddcf676fed2bf3ac58b60d6",
+      "base_sha": "7b393c92f007d7789336bbbbe42b0aee3417e2c3",
       "repository": "AtlasReaper311/specular-sonify"
     },
     {
       "base_branch": "main",
-      "base_sha": "7994afe627742fcff146b32e1e0cf3b086568bce",
+      "base_sha": "22e7e028931c4ccc737b6ea6f6b72bad553fdde5",
       "repository": "AtlasReaper311/specular-telemetry"
     },
     {
       "base_branch": "main",
-      "base_sha": "8e79be0b5269862d6d7d4e4932233845680c5242",
+      "base_sha": "b57823e640dd59944d6ae13ec8358222106ebd51",
       "repository": "AtlasReaper311/status"
     }
   ],
   "schema_version": "atlas-control-plane/gardener-finding-bundle/v1",
   "source_commit": "d8b99b729862bf070cec545f225d84ea649399e5",
-  "source_report_digest": "sha256:5b52430749e3153eec0670cdd3fa1e8a922927d94d071368f50c2d72395fdc05",
+  "source_report_digest": "sha256:90cf8ea3139b6135c0ff821ab795dabc04fd960fad87fae3578e54cc0b3e4d11",
   "source_run_attempt": 1,
-  "source_run_id": "50865917546",
+  "source_run_id": "52367906804",
   "source_workflow": ".github/workflows/audit.yml"
 }
